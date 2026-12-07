@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+artifacts/
+*.pth
+*.pt
+data/
+artifacts/
+.ipynb_checkpoints/
+
+.env
+*.zip
+.ruff_cache/
+.pytest_cache/
+
+.DS_Store
+notebooks/00_ref_classifier.ipynb

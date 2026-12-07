@@ -1,0 +1,37 @@
+[project]
+name = "covict-net"
+version = "0.1.0"
+description = "Open-source deep learning pipeline and web app that analyses chest CT slices for COVID-19 patterns. Research and educational use only, not a medical device."
+readme = "README.md"
+authors = [
+    { name = "devlprkhan", email = "devlpr.khan@gmail.com" }
+]
+keywords = ["deep-learning", "pytorch", "medical-imaging", "ct-scan", "covid-19", "image-classification"]
+requires-python = ">=3.12"
+dependencies = [
+    "torch==2.2.2; sys_platform == 'darwin' and platform_machine == 'x86_64'",
+    "torchvision==0.17.2; sys_platform == 'darwin' and platform_machine == 'x86_64'",
+    "numpy<2; sys_platform == 'darwin' and platform_machine == 'x86_64'",
+    "torch>=2.3; sys_platform != 'darwin' or platform_machine != 'x86_64'",
+    "torchvision>=0.18; sys_platform != 'darwin' or platform_machine != 'x86_64'",
+    "pillow",
+    "pandas",
+    "scikit-learn",
+    "matplotlib",
+    "tqdm",
+]
+
+[project.scripts]
+covict-net = "covict_net:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "jupyter>=1.1.1",
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
