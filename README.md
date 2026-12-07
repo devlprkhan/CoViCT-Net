@@ -71,7 +71,7 @@ The stack below is the current plan and may change as the project evolves.
 ### Setup
 
 ```bash
-git clone https://github.com/<your-username>/CoViCT-Net.git
+git clone https://github.com/devlprkhan/CoViCT-Net.git
 cd CoViCT-Net
 uv sync
 uv run python main.py
